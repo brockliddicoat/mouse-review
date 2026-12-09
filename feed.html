@@ -1,52 +1,64 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Mouse progress</title><style>
-:root{--paper:#f5f5f2;--ink:#0d0d0d;--ink3:#777774;--rule:#0d0d0d1f;--blue:#1f4fe0;--red:#e5322d;--yellow:#f5c400}
-@media(prefers-color-scheme:dark){:root{--paper:#0c0c0d;--ink:#efefec;--ink3:#8a8a87;--rule:#efefec24;--blue:#4d7dff;--red:#ff5148;--yellow:#ffd21f}}
+:root{--paper:#f5f5f2;--ink:#0d0d0d;--ink2:#4a4a47;--rule:#0d0d0d1f;--blue:#1f4fe0;--red:#e5322d;--yellow:#f5c400}
+@media(prefers-color-scheme:dark){:root{--paper:#0c0c0d;--ink:#efefec;--ink2:#b5b5b0;--rule:#efefec24;--blue:#4d7dff;--red:#ff5148;--yellow:#ffd21f}}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.5 Inter,"Helvetica Neue","Segoe UI",system-ui,sans-serif}
 main{max-width:1280px;margin:0 auto;padding:clamp(1rem,4vw,2.5rem)}h1{font-size:clamp(2.2rem,7vw,4.5rem);letter-spacing:-.03em;line-height:1;margin:2rem 0 .5rem}
-.lede{color:var(--ink3);max-width:62ch;margin:0 0 1.5rem}article{border-top:1px solid var(--rule);padding:1.5rem 0 3rem}
-header{display:flex;justify-content:space-between;align-items:center;gap:1rem}.label{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
+.lede{color:var(--ink2);max-width:62ch;margin:0 0 1rem}article{border-top:1px solid var(--rule);padding:1.5rem 0 3rem}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}.label{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
 .st{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;padding:.15rem .5rem;border:1px solid var(--rule);white-space:nowrap}
-.st.un{border-color:var(--yellow)}.st.ok{border-color:var(--ink)}.st.sk{border-color:var(--blue);color:var(--blue)}
+.st.un{border-color:var(--yellow)}.st.ok{border-color:var(--ink)}.st.sk{border-color:var(--blue);color:var(--blue)}.st.se{border-style:dashed;border-color:var(--ink2)}
 h2{font-size:1.5rem;letter-spacing:-.02em;margin:.5rem 0 .25rem}p{max-width:72ch;margin:0 0 1rem}
 .imgs{display:grid;gap:.5rem}.imgs.n2{grid-template-columns:1fr 1fr}.imgs.n3{grid-template-columns:repeat(3,1fr)}@media(max-width:700px){.imgs.n2,.imgs.n3{grid-template-columns:1fr}}
 img{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--rule);cursor:zoom-in}
-nav a,nav button{color:var(--ink);margin-right:1rem;font:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+nav a{color:var(--ink);margin-right:1rem}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 2rem}.chips button{font:inherit;font-size:.8rem;padding:.25rem .7rem;border:1px solid var(--rule);background:none;color:var(--ink);cursor:pointer}
-.chips button.on{background:var(--ink);color:var(--paper)}
-#lock{max-width:34rem;margin:20vh auto;padding:1rem}#lock input{width:100%;font:inherit;padding:.6rem;border:1px solid var(--ink);background:var(--paper);color:var(--ink);margin:.75rem 0}
-#lock button{font:inherit;padding:.5rem 1rem;border:0;background:var(--blue);color:#fff;cursor:pointer}.err{color:var(--red)}
+.chips button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+#keybox{margin:0 0 1.5rem;max-width:40rem}#keybox summary{cursor:pointer;color:var(--ink2)}#keybox input{width:100%;font:inherit;padding:.5rem;border:1px solid var(--ink);background:var(--paper);color:var(--ink);margin:.5rem 0}
+#keybox button{font:inherit;padding:.4rem 1rem;border:0;background:var(--blue);color:#fff;cursor:pointer}.err{color:var(--red)}
 #zoom{position:fixed;inset:0;background:var(--paper);overflow:auto;display:none;z-index:9;cursor:zoom-out}#zoom img{width:auto;max-width:none;border:0;cursor:zoom-out}
 </style></head><body>
-<div id="lock" hidden><h2>This page is private</h2><p>Open it with the link from the chat, or paste the access key here. It stays on this device.</p>
-<input id="k" autocomplete="off" spellcheck="false" placeholder="access key"><button id="go">Open</button><p class="err" id="err"></p></div>
-<main id="app" hidden><nav><a href="./">Review</a><a href="feed.html">Progress pictures</a><button id="reload">Check for new pictures</button></nav>
-<h1>Progress, in pictures</h1><p class="lede" id="lede"></p><div class="chips" id="chips"></div><div id="list"></div></main>
+<main><nav><a href="./">Review site</a><a href="feed.html">Progress pictures</a></nav>
+<h1>Progress, in pictures</h1><p class="lede" id="lede">Loading the pictures.</p>
+<details id="keybox" hidden><summary id="keysum"></summary><p>Pictures that show other makers' mice stay sealed. Your private link opens them on this device. Or paste the link or the key here.</p>
+<input id="k" autocomplete="off" spellcheck="false" placeholder="private link or key"><button id="go" type="button">Open</button><p class="err" id="err"></p></details>
+<div class="chips" id="chips"></div><div id="list"></div></main>
 <div id="zoom"></div>
 <script>
 const $=s=>document.querySelector(s), b64u=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
-let KEY=null, DATA=null, AREA='';
-async function load(k){ const key=await crypto.subtle.importKey('raw',b64u(k),'AES-GCM',false,['decrypt']);
-  const d=async u=>{const b=new Uint8Array(await (await fetch(u,{cache:'no-cache'})).arrayBuffer());return crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},key,b.slice(12))};
-  DATA=JSON.parse(new TextDecoder().decode(await d('feed/index.bin'))); KEY=d; }
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function render(){ const es=DATA.entries.filter(e=>!AREA||e.area===AREA);
-  $('#lede').textContent='Newest first. Every step posts a picture. "Sketch" = a plan drawn before any CAD. "Unreviewed" = made but not yet checked. '+DATA.entries.length+' entries.';
-  const areas=[...new Set(DATA.entries.map(e=>e.area))];
+const SHAPE=/^[A-Za-z0-9_-]{43}$/, FILE=/^[A-Za-z0-9_-]+\.(jpg|bin)$/;
+let OPEN=[], SEALED=[], SEALED_STATE='nokey', SEALED_COUNT=0, AREA='', OPENER=null;
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function keyIn(t){t=String(t||'').trim();const m=/(?:^|[#&?])k=([A-Za-z0-9_-]+)/.exec(t);const k=m?m[1]:t;return SHAPE.test(k)?k:'';}
+function saved(){try{return localStorage.getItem('mr_key')||''}catch(e){return ''}}
+async function getBuf(u){const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);return new Uint8Array(await r.arrayBuffer());}
+async function loadOpen(){try{const r=await fetch('feed/open.json',{cache:'no-cache'});const d=await r.json();OPEN=d.entries||[];SEALED_COUNT=+d.sealed_entries||0;}catch(e){OPEN=[];}}
+async function loadSealed(k){ SEALED=[]; OPENER=null; if(!k){SEALED_STATE='nokey';return;} if(!(window.crypto&&crypto.subtle)){SEALED_STATE='nocrypto';return;}
+  try{ const key=await crypto.subtle.importKey('raw',b64u(k),'AES-GCM',false,['decrypt']);
+    const open=async b=>new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},key,b.slice(12)));
+    const doc=JSON.parse(new TextDecoder().decode(await open(await getBuf('feed/index.bin'))));
+    SEALED=(doc.entries||[]).map(e=>Object.assign({},e,{sealed:true})); OPENER=open; SEALED_STATE='ok';
+  }catch(e){SEALED_STATE='badkey';} }
+function render(){ const all=OPEN.concat(SEALED).sort((a,b)=>a.time<b.time?1:a.time>b.time?-1:0);
+  const es=all.filter(e=>!AREA||e.area===AREA);
+  $('#lede').textContent='Newest first. Every step posts a picture. "Sketch" = a plan drawn before any CAD. "Not reviewed yet" = made but not yet checked. '+all.length+' posts.';
+  $('#keybox').hidden=SEALED_STATE==='ok'||!SEALED_COUNT;
+  $('#keysum').textContent=SEALED_STATE==='badkey'?'The saved key did not open the sealed pictures. Try your private link again.':SEALED_COUNT+' more '+(SEALED_COUNT===1?'post is':'posts are')+' sealed: they show other makers’ mice.';
+  const areas=[...new Set(all.map(e=>e.area))];
   $('#chips').innerHTML=['',...areas].map(a=>'<button class="'+(a===AREA?'on':'')+'" data-a="'+esc(a)+'">'+(a?esc(a):'Everything')+'</button>').join('');
-  $('#list').innerHTML=es.map(e=>{const cls={reviewed:'ok',sketch:'sk'}[e.status]||'un';
-    return '<article><header><span class="label">'+esc(e.area)+' · '+esc(e.time.replace('T',' '))+(e.by?' · account '+esc(e.by):'')+'</span><span class="st '+cls+'">'+esc(e.status||'unreviewed')+'</span></header><h2>'+esc(e.title)+'</h2><p>'+esc(e.caption)+'</p><div class="imgs n'+Math.min(e.images.length,3)+'">'+
-      e.images.map(i=>'<img data-f="'+i.f+'" width="'+i.w+'" height="'+i.h+'" alt="'+esc(e.title)+'">').join('')+'</div></article>'}).join('');
-  const io=new IntersectionObserver(xs=>xs.forEach(async x=>{ if(!x.isIntersecting) return; io.unobserve(x.target);
-    x.target.src=URL.createObjectURL(new Blob([await KEY('feed/'+x.target.dataset.f)],{type:'image/jpeg'})); }),{rootMargin:'800px'});
+  $('#list').innerHTML=es.map(e=>{const cls={reviewed:'ok',sketch:'sk'}[e.status]||'un';const words={reviewed:'Reviewed',sketch:'Sketch','smoke test':'Smoke test'}[e.status]||'Not reviewed yet';
+    return '<article><header><span class="label">'+esc(e.area)+' · '+esc(String(e.time).replace('T',' '))+(e.by?' · account '+esc(e.by):'')+'</span><span>'+(e.sealed?'<span class="st se">Sealed</span> ':'')+'<span class="st '+cls+'">'+esc(words)+'</span></span></header><h2>'+esc(e.title)+'</h2><p>'+esc(e.caption)+'</p><div class="imgs n'+Math.min((e.images||[]).length,3)+'">'+
+      (e.images||[]).filter(i=>FILE.test(i.f)).map(i=>'<img data-f="'+i.f+'" data-s="'+(e.sealed?1:0)+'" width="'+(+i.w||4)+'" height="'+(+i.h||3)+'" alt="'+esc(e.title)+'">').join('')+'</div></article>'}).join('');
+  const io=new IntersectionObserver(xs=>xs.forEach(async x=>{ if(!x.isIntersecting) return; io.unobserve(x.target); const f=x.target.dataset.f;
+    if(x.target.dataset.s==='1'){ try{ x.target.src=URL.createObjectURL(new Blob([await OPENER(await getBuf('feed/'+f))],{type:'image/jpeg'})); }catch(err){} }
+    else x.target.src='feed/'+f; }),{rootMargin:'800px'});
   document.querySelectorAll('img[data-f]').forEach(i=>io.observe(i)); }
 document.addEventListener('click',e=>{ const t=e.target;
   if(t.dataset&&t.dataset.a!==undefined&&t.closest('#chips')){AREA=t.dataset.a;render();}
   else if(t.closest('#zoom')){$('#zoom').style.display='none';$('#zoom').innerHTML='';}
   else if(t.tagName==='IMG'&&t.src){$('#zoom').innerHTML='<img src="'+t.src+'">';$('#zoom').style.display='block';} });
-async function start(k){ try{ await load(k); localStorage.setItem('mr_key',k); $('#lock').hidden=true; $('#app').hidden=false; render(); }
-  catch(e){ $('#app').hidden=true; $('#lock').hidden=false; $('#err').textContent=k?'That key did not open the page.':''; } }
-$('#go').onclick=()=>start($('#k').value.trim()); $('#reload').onclick=()=>start(localStorage.getItem('mr_key'));
-let k=new URLSearchParams(location.hash.slice(1)).get('k'); if(k) history.replaceState(null,'',location.pathname);
-k=k||localStorage.getItem('mr_key'); if(k) start(k); else $('#lock').hidden=false;
+$('#go').onclick=async()=>{ const k=keyIn($('#k').value); if(!k){$('#err').textContent='That is not a private link or a key.';return;}
+  await loadSealed(k); if(SEALED_STATE==='ok'){try{localStorage.setItem('mr_key',k)}catch(e){} $('#err').textContent='';} else $('#err').textContent='That key did not open the sealed pictures.'; render(); };
+(async()=>{ let k=keyIn(location.hash.slice(1)); if(/^#k=/.test(location.hash)){ if(k){try{localStorage.setItem('mr_key',k)}catch(e){}} history.replaceState(null,'',location.pathname); }
+  await loadOpen(); await loadSealed(k||saved()); render(); })();
 </script></body></html>

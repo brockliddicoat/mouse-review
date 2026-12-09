@@ -1,0 +1,13 @@
+{
+ "schema": 2,
+ "generated": "2026-12-09T06:24:41Z",
+ "links": [
+  {
+   "label": "Progress pictures",
+   "href": "feed.html"
+  }
+ ],
+ "feed": "feed/open.json",
+ "feed_sealed": "feed/index.bin",
+ "rounds": []
+}

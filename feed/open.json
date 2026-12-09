@@ -1,0 +1,2023 @@
+{
+ "v": 2,
+ "sealed_entries": 25,
+ "entries": [
+  {
+   "time": "2026-12-09T01:41",
+   "area": "Printing",
+   "title": "Fable's six research verdicts and what each one changed",
+   "caption": "Fable approved all six research notes, five of them with conditions, so the print rules now assume 0.14 mm layers and one material per print, and four open choices (the fin details, the screw-post height, a stop that holds the board in place, and the screw set) went to account B.",
+   "status": "unreviewed",
+   "by": "A (Opus)",
+   "images": [
+    {
+     "f": "b004ff8e6e1135892c4f.jpg",
+     "w": 1800,
+     "h": 1552
+    }
+   ],
+   "origin": "ours"
+  },
+  {
+   "time": "2026-12-09T01:21",
+   "area": "Simulation",
+   "title": "Crush test check V1: why the crush model was softer than the linear press, and what is fixed",
+   "caption": "The rebuilt crush model (blue) now stays within about 15 % on the press and 3 % on the pistons of a linear check on the same mesh with the same contact (yellow) from 0.1 mm of travel to the first crack, but it is still about 40 % (press) and 20 % (pistons) softer than the linear press test, mostly because the two models mesh the shell and touch the mouse differently (short test runs, plastic assumed ABS; Opus, not yet reviewed by Fable).",
+   "status": "unreviewed",
+   "by": "A (Opus)",
+   "images": [
+    {
+     "f": "85f67fa199de0f95def0.jpg",
+     "w": 2050,
+     "h": 740
+    }
+   ],
+   "origin": "ours"
+  },
+  {
+   "time": "2026-12-08T23:45",
+   "area": "Structure",
+   "title": "What limits the side board's way in past the low tie",
+   "caption": "Cutting a few ribs back by a quarter of a millimetre does not buy the side board more room past the low tie: its own two posts, a screw post, the tie and the skin hold the way in to 0.2 mm (0.3 mm on a longer route), and with both ties in place no way in was found at all.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "022f01f3dd565dabe99e.jpg",
+     "w": 2400,
+     "h": 2010
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T23:25",
+   "area": "Structure",
+   "title": "The chosen structure with the front box: numbers",
+   "caption": "With the flat head in front tilted to follow the buttons and joined to both the old front rib and the new rib, the chosen structure gives side squeeze +138 %, palm press +36 %, front edge +60 % and twist +17 % for 0.47 g, and stays at least 0.43 mm from the buttons pressed all the way.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "2f6f94d6084e1d35d782.jpg",
+     "w": 2400,
+     "h": 1100
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T23:25",
+   "area": "Structure",
+   "title": "Sketch: the chosen structure with the front box",
+   "caption": "Rough sketch of the chosen structure before it is modelled in Fusion: the new rib in front of the wheel, the tilted flat head that joins it to the rib behind (two close-ups show it against the button at rest and pressed), the low tie, the thicker rear brackets and the moved bar.",
+   "status": "sketch",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "73db11a10685de0e7d54.jpg",
+     "w": 2400,
+     "h": 2350
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T23:13",
+   "area": "Structure",
+   "title": "The chosen structure after the check with the buttons pressed",
+   "caption": "With the new rib shaped to clear the fully pressed buttons and joined to the flat head of the rib behind it, the chosen structure gives side squeeze +137 %, palm press +35 %, front edge +57 % and twist +17 % for 0.46 g, and the existing flat heads stay at least 0.5 mm clear of the pressed buttons.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "2f6f94d6084e1d35d782.jpg",
+     "w": 2400,
+     "h": 1100
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T21:32",
+   "area": "Structure",
+   "title": "The side board's way in past the low tie, checked on the final structure",
+   "caption": "With all four changes in place the side board still gets in past the low tie, but only just: it goes in steep with its front end first, is swung round and tipped flat over the tie, with 0.2 mm to spare at three places, and no roomier way has been found.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "8719623443f8e0590180.jpg",
+     "w": 2400,
+     "h": 2010
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T19:57",
+   "area": "Structure",
+   "title": "The chosen structure against the present one and the other candidates",
+   "caption": "The chosen structure (a rib in front of the wheel, a straight low tie at the waist, thicker rear brackets, the back bar moved into the last arch) raises side-squeeze stiffness from 84 to 197 N/mm, palm press by 31 %, front edge by 58 % and twist by 17 % for 0.43 g, and brings the first stress estimate at the rear brackets under the limit.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "2f6f94d6084e1d35d782.jpg",
+     "w": 2400,
+     "h": 1100
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T19:57",
+   "area": "Structure",
+   "title": "Sketch: the four changes of the chosen structure",
+   "caption": "Rough sketch of the four changes before they are modelled in Fusion: where each new or changed member sits, what it adds on its own, and how the low tie clears the parts above and below it (about 1.6 mm).",
+   "status": "sketch",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "73db11a10685de0e7d54.jpg",
+     "w": 2400,
+     "h": 2350
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T19:48",
+   "area": "Structure",
+   "title": "The side board can get past a straight low tie: one way found",
+   "caption": "With a straight tie low at the waist the side board can no longer go straight up into place, but the search found one way that passes every check: it goes in tilted, stands nearly on edge inside the shell and is then turned flat onto its seat (smallest room on the way 0.2 mm).",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "ef1c70aa25ed5654ae47.jpg",
+     "w": 2400,
+     "h": 1695
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T19:12",
+   "area": "Structure",
+   "title": "Ties that pass over the side board: what each adds, and which fit",
+   "caption": "A wall-to-wall tie that starts low on the right wall and passes over the side board fits in 61 of 216 places tried; the best adds 56 % in side squeeze for 0.16 g, against 128 % for the straight low tie that the side board cannot pass.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "b4020200a8f8a4d329a1.jpg",
+     "w": 2400,
+     "h": 1720
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T19:12",
+   "area": "Structure",
+   "title": "Structure, stage 1: modelled with Fusion's own features",
+   "caption": "The first part of the structure rebuilt in Fusion from planes, sketches, extrudes and fillets: nine arches, the bar at the back, both rear brackets and one each of a screw post, a cross rib with its flat heads and a rail, every one within 0.034 mm of the earlier script-made shape (main buttons and boards are not shown, so the rail and cross rib at the front look as if they hang free).",
+   "status": "smoke test",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "65e47cb94902b97bddf3.jpg",
+     "w": 2600,
+     "h": 1740
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T19:12",
+   "area": "Structure",
+   "title": "A straight wall-to-wall tie at the waist: what it adds, and where it fits",
+   "caption": "Each square is one straight tie tried alone: low at the waist it would more than double side-squeeze stiffness but stops the side board going in, and a third of the places end in an opening for the side buttons where there is no wall to join; the few that fit sit above the side board and add 28 to 52 %.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "fe637df93b87453f9add.jpg",
+     "w": 2014,
+     "h": 2600
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T17:54",
+   "area": "Structure",
+   "title": "Members that span the full width, added one at a time to the present structure",
+   "caption": "A slim tie at the waist adds 76 % in side squeeze for 0.18 g, and the first concept's four beams add 44 % in palm press and 52 % in squeeze once the ribs they stood on come back with them (2.31 g); as drawn, each of them is in the way of a board going in.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "21545d0850db692cce2f.jpg",
+     "w": 2182,
+     "h": 2600
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T17:54",
+   "area": "Structure",
+   "title": "A full-width beam low in the shell, tried at every position",
+   "caption": "A wall-to-wall beam low at the waist would more than triple the side-squeeze stiffness (84 to about 280 N/mm), but every place where it helps is in the way of the side board going in; the places that are free, behind the battery, only stiffen the rear corner.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "24eb7eddefe5b5f6d492.jpg",
+     "w": 2400,
+     "h": 2590
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T16:01",
+   "area": "Structure",
+   "title": "First stress estimate at the design loads (shell model)",
+   "caption": "First stress estimate from the shell model at the design loads: along the printed layers everything stays inside the limit, but across the layers small spots at joints go over the single-load limit in five of the six loads, worst at the rear brackets in twist (2.2 times); the model has no fillets, so the check on the solid model has to confirm it.",
+   "status": "unreviewed",
+   "by": "B (Opus)",
+   "images": [
+    {
+     "f": "8e3c31e2416d5e8728b3.jpg",
+     "w": 2400,
+     "h": 1500
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T15:56",
+   "area": "Structure",
+   "title": "Test: ribs modelled in Fusion itself",
+   "caption": "Three test pieces (two hoops and a bar) were drawn, cut to the skin and filleted with Fusion's own tools, and they rebuild correctly when their thickness, depth and height are changed.",
+   "status": "smoke test",
+   "by": "B",
+   "images": [
+    {
+     "f": "2a8cb000422b02f80a19.jpg",
+     "w": 2400,
+     "h": 1500
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T15:53",
+   "area": "Structure",
+   "title": "What each part of the present structure does (stiffness)",
+   "caption": "Each part of the present structure taken out on its own in the quick stiffness model: the arches carry the palm, the two small rear brackets and the main circuit board carry almost all of the side squeeze and twist, the rests carry the click, the bar at the back carries the rear corner, and the curved roof ribs and the centre rib add under 1 %.",
+   "status": "unreviewed",
+   "by": "B (Opus)",
+   "images": [
+    {
+     "f": "9ae54c6f1c537b7d247c.jpg",
+     "w": 2013,
+     "h": 2600
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T15:53",
+   "area": "Structure",
+   "title": "A full-width beam along the bottom: what it adds at each position",
+   "caption": "A full-width beam along the bottom edge helps only at the back, where the present bar already sits (rear corner +60 %); further forward it lies in the main board's way in and would add almost nothing to side squeeze.",
+   "status": "unreviewed",
+   "by": "B (Opus)",
+   "images": [
+    {
+     "f": "0fb6758390146a6ce335.jpg",
+     "w": 2053,
+     "h": 2600
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T15:50",
+   "area": "Structure",
+   "title": "The structures proposed so far, in the same test",
+   "caption": "All 14 structures proposed so far, re-run in the same quick stiffness test after removing a stand-in tie that an earlier version of this sheet wrongly included: the cross beams at the best places are about three times stiffer in side squeeze than the present structure (248 against 84 N/mm), while the present structure leads in palm, rear corner and click.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "b5cd3cd6e493edd70ea4.jpg",
+     "w": 1835,
+     "h": 2600
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T15:09",
+   "area": "Structure",
+   "title": "What each part of the structure is for, and what backs it",
+   "caption": "Each part of today's rib structure with what it is for and which earlier run backs it: blue has a run, yellow was placed by a rule or by my reading of a note, red is what you doubted; today's structure as a whole has never been tested in any tool.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "5f10a55a1d15e868b59b.jpg",
+     "w": 1431,
+     "h": 2600
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T15:09",
+   "area": "Structure",
+   "title": "Members that spanned the full width, and when they went",
+   "caption": "The full-width beams of the first concept were removed on 7 December on my misreading of a note about span width and were never put back; each step is shown with its date and the recorded reason.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "1cd5bdd2c3f8d05ad2d2.jpg",
+     "w": 2400,
+     "h": 2000
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T14:18",
+   "area": "Structure",
+   "title": "The printed piece as one CAD solid",
+   "caption": "The printed piece as one real CAD body in Fusion: the shell with its ribs, T-beams, posts and mounts joined to it, seen from below, from above with the main buttons off, and in two cuts; a sliver of rib in the gap in front of the main buttons and one fillet strip are still to be corrected.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "fb5823366b10c01944e8.jpg",
+     "w": 2400,
+     "h": 1858
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T12:31",
+   "area": "Buttons",
+   "title": "Thumb buttons: where each one can hinge, and how the press would feel",
+   "caption": "How heavy and how long the press of each thumb button would be for each end it could hinge at: the rear button has no good simple hinge, because its switch sits close to its back end.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "d2cb9ec34202397e9d56.jpg",
+     "w": 2400,
+     "h": 2340
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T12:19",
+   "area": "Structure",
+   "title": "The whole mouse in 3D: state of today",
+   "caption": "The whole mouse as one 3D model, as it stands today: skin, ribs, both boards, battery, wheel and screws together, seen from above, from below, without the skin and cut along the middle.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "a5a0a7244fdc9da2e197.jpg",
+     "w": 2400,
+     "h": 1890
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T11:53",
+   "area": "Structure",
+   "title": "The whole mouse as a Fusion document",
+   "caption": "The first look at the whole mouse as one 3D model in Fusion: skin, ribs, both boards, battery, wheel and screws together, from above, from below, without the skin and cut along the middle.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "a50fdbcb7469010f8833.jpg",
+     "w": 2400,
+     "h": 1858
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T11:41",
+   "area": "Parts",
+   "title": "Battery and wheel: the free space today",
+   "caption": "Where the battery and the wheel sit today and what is around them: the battery lies just above the bottom cross tie, and the skin and main buttons have no opening for the wheel yet.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "5c1160efcb62d9244776.jpg",
+     "w": 2400,
+     "h": 2340
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T09:29",
+   "area": "Buttons",
+   "title": "Thumb wall: the room left for two buttons",
+   "caption": "A survey of the thumb wall: the rib along its top runs through where the two buttons were drawn and the pocket for the side board's tab sits under the front button's rear corner, so both buttons will be redrawn around the two switch points.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "6ee005a04538f999b971.jpg",
+     "w": 2261,
+     "h": 2600
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T09:03",
+   "area": "Assembly",
+   "title": "The side board's last move: straight up onto its two posts",
+   "caption": "The side board waits half a millimetre below its seat, then moves straight up onto its two new screw posts; on the sheet's own solids it clears every rib and post, and the tightest spot is 0.07 mm, at the board's front tab in its pocket in the side wall.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "91d1d868bbe0104088aa.jpg",
+     "w": 2400,
+     "h": 760
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T09:02",
+   "area": "Structure",
+   "title": "Side board mounts: two screw posts, each on a rib that is already there",
+   "caption": "The side board gets two screw posts from below: the front one hangs on the cross rib at the front screw row, the rear one on the arch behind the thumb buttons, and both boards still go in past them.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "be9bbe9809726cffc23d.jpg",
+     "w": 2400,
+     "h": 1610
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T08:03",
+   "area": "Buttons",
+   "title": "Side board mounts: the free space today",
+   "caption": "The rear screw of the side board has a clear straight path from below and 12 mm of room above for its post; the front screw must be driven before the main board goes in (afterwards the left main switch is in the way), and its post has only 5.9 mm before it reaches the skin and the main button.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "b730a5a89df70bc8d209.jpg",
+     "w": 2400,
+     "h": 1980
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T07:24",
+   "area": "Parts",
+   "title": "The battery, round 6: the yellow tape corrected",
+   "caption": "The tape is now a solid yellow film that stays yellow over the board, and the parts under it show only as bumps and dips in its surface.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "f8704fb4bbdb52471634.jpg",
+     "w": 2520,
+     "h": 1902
+    },
+    {
+     "f": "52f4af5885ca502e8e00.jpg",
+     "w": 2400,
+     "h": 1600
+    }
+   ],
+   "origin": "ours"
+  },
+  {
+   "time": "2026-12-08T06:40",
+   "area": "Assembly",
+   "title": "Both boards go in on the revision C frame",
+   "caption": "On the repaired revision C frame the side board goes in first and the main board then drops in over its two rests; the tightest spots are 0.08 mm at the side board's tab in its pocket and 0.22 mm at the main board's edge.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "6c8601b710532e0a3911.jpg",
+     "w": 2600,
+     "h": 1186
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T05:29",
+   "area": "Structure",
+   "title": "What taking weight out of the ribs costs",
+   "caption": "Taking the ribs from 3.40 g down to their lightest possible 3.22 g drops the palm-press stiffness from 1.08 to 0.93 times today's and makes the frame under the buttons about half as stiff, while the click stays about 5 times firmer, so the ribs stay at 3.40 g.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "b5e39c7b12495d098218.jpg",
+     "w": 1600,
+     "h": 900
+    }
+   ],
+   "origin": "ours"
+  },
+  {
+   "time": "2026-12-08T05:12",
+   "area": "Structure",
+   "title": "Concept C2, revision C: your nine marks worked in",
+   "caption": "The inside structure redrawn with your nine marks, plus two rests under the main board so it no longer sags under a click.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "9189a83ea8d525ab1244.jpg",
+     "w": 2600,
+     "h": 2048
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T04:43",
+   "area": "Assembly",
+   "title": "How the main board goes in over its click support",
+   "caption": "The main board goes in over two rests under its front corners by tilting the nose up 4 degrees, sliding back 1.3 mm, lifting and sliding forward; the ledge variant in the lower row also works but needs a 15 degree roll, so the rests are chosen.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "12c309a73822bc59c6c3.jpg",
+     "w": 2600,
+     "h": 1186
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T03:23",
+   "area": "Printing",
+   "title": "Test print K1: a 23 mm slice of the hump with pull-out fins",
+   "caption": "A 9 g test slice, ready to print: it shows whether the built-in support fins pull out cleanly with one empty layer (left) or two (right), and from which slope a rib edge needs no fin.",
+   "status": "reviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "3f371b9f508bcc48b569.jpg",
+     "w": 2600,
+     "h": 1473
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T02:54",
+   "area": "Structure",
+   "title": "Click support: the main board sags under the switches; two rests under its front corners stop it",
+   "caption": "Under a 1 N click the thin main board sags 0.25 mm at the left switch today; two rests under its front corners bring that to about 0.04 mm, and with the scroll encoder's researched size the board can be put in over them.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "b6312d528754378d6b2f.jpg",
+     "w": 2600,
+     "h": 1213
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T02:43",
+   "area": "Structure",
+   "title": "C2 revision C: rear brackets and left front post settled",
+   "caption": "Lowering the curved rear bracket by 1.1 mm keeps the side-squeeze stiffness (0.98 of today) and clears the side board; on the left front post only the tie alone lets the side board in, and that version is still stiffer overall than C2 today.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "372bcf1e6372b60a0b2a.jpg",
+     "w": 2600,
+     "h": 1473
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T02:33",
+   "area": "Buttons",
+   "title": "Side board: the way in",
+   "caption": "The side board goes in tilted and turned, strip first, and its arm swings up behind the right rear post; the tightest place on the way is 0.26 mm, and it only works with no column above the left front screw post.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "484f0775cac882698fd1.jpg",
+     "w": 2600,
+     "h": 1300
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-08T00:01",
+   "area": "Structure",
+   "title": "Concept C2: the marked sheet, measured",
+   "caption": "Your marked sheet, measured: the tail rib, your pink pair and the T-beams all go in, graded rib depth makes the rear corner 67 % stiffer at the same weight, and the cross beam that both pays and fits is at the very bottom edge under the tail.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "e9a63204721a577a909c.jpg",
+     "w": 2600,
+     "h": 1473
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T23:29",
+   "area": "Structure",
+   "title": "How big should the fillets be?",
+   "caption": "A 0.4 mm rounding where every rib meets the skin halves the peak stress there for 0.1 g, so every rib gets one; bars that meet in one plane get 2.4 mm; bigger rounding along the ribs costs more weight than the stress it saves.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "98ca3cc54ee7e0d124ba.jpg",
+     "w": 1650,
+     "h": 1705
+    }
+   ],
+   "origin": "ours"
+  },
+  {
+   "time": "2026-12-07T22:45",
+   "area": "Simulation",
+   "title": "Simulation fixes from the review: same mesh every run, flat elements refused, every answer checked, failed answers marked",
+   "caption": "The review of the simulation found that the same model gave a different mesh on almost every run, and that a mesh with one flattened element gave answers up to 78 % wrong with no warning. Fixed and live since 20:09 today: the mesher now gives the same mesh every time; a mesh with a flat element is meshed again (up to 3 times) and otherwise refused with a clear message; after every solve the answer is checked (does the solve fit the equations, do the forces balance) and result.json says valid true or false with the reason; parts that are not tied to the rest are an error; the skate pads can no longer pull the mouse down onto the mat; and the strength check for printed parts and the board now includes in-plane shear, which can raise their failure index (printed PPA-CF shell 1.12 to 2.25 times, board up to 3 times, depending on how the material is loaded). The first picture is the review's thin-plate test solved 30 times: before, 3 runs were 16 %, 78 % and 68 % wrong; after, all 30 give the same right answer (0.05 % off). The 7 textbook checks still pass. Second round, live since 22:01: a check of these fixes found that an answer that fails the checks still looked like a good one in three places. Now its picture gets a red frame and a banner saying NOT VALID with the reason (second picture, drawn in the site's colours: a press on the front edge of the ribbed example mouse would tip a mouse that only rests on its skates, so these numbers must not be used), the table that compares mesh sizes gets a valid column and compares nothing with a failed run, and the simulation command ends with code 3 instead of 0. No number changed; 53 tests pass. One consequence needs a decision: with today's standard load cases most mice now come out not valid, because 3 to 5 of the 9 cases (front-edge press, rear-corner press, some button presses) would tip a mouse that only rests on its skates, or the skates act as clamps (side squeeze). Those cases need the hand's reaction written into them. 38 earlier result files (vault mice, baselines, OP1, ribbed) and one press result were made with the old code and must be run again, and their pictures carry no NOT VALID mark until then; so must the baseline-v2 runs started at 20:36, which use a copy of the last commit and therefore still the old code until the fixes are committed. The list is in sim/FIXES-2026-12-07.md. Opus, not yet reviewed by Fable.",
+   "status": "unreviewed",
+   "by": "A (Opus)",
+   "images": [
+    {
+     "f": "7b0e1575fe310e437202.jpg",
+     "w": 1875,
+     "h": 840
+    },
+    {
+     "f": "d8555cded735fbbaee33.jpg",
+     "w": 1628,
+     "h": 1384
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T22:28",
+   "area": "Structure",
+   "title": "Front screw posts, round 2: can one tie replace the column?",
+   "caption": "No: without the column the click gets 30 to 40 % softer, so each front post keeps its column and gets one tie that tapers toward the wall (twist 1.11 and click 1.21 of the plain arches, for 0.10 g).",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "3e44d291b50f5c6b2dd1.jpg",
+     "w": 2600,
+     "h": 1473
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T22:18",
+   "area": "Structure",
+   "title": "Front screw posts: which connection keeps the mouse stiff in twist",
+   "caption": "A slim tie from each front screw post to its wall brings concept C2 from 0.76 back to 1.07 of the plain arches in twist for 0.06 g, close to what the tall beam gave at five times the weight; whether the tie can replace the column is being run now.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "353d2a280f36b44b7426.jpg",
+     "w": 2600,
+     "h": 1473
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T21:56",
+   "area": "Printing",
+   "title": "Printed base down with no supports: what would hang in the air",
+   "caption": "Printed base down with no supports at all, nearly the whole roof, the top stretch of every rib and the main buttons would be laid in mid-air (yellow), so the ribs get print-only fins under them next.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "49195f39559612939dbb.jpg",
+     "w": 2600,
+     "h": 1473
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T21:56",
+   "area": "Structure",
+   "title": "Concept C2 against the plain arches: six load cases",
+   "caption": "Quick strength check of concept C2: about 15 % stiffer than the plain arches when pressed from above, but 19 % softer in twist, which points at how its front screw posts are held, so that is being tested next.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "8cfab3792c7785923474.jpg",
+     "w": 2600,
+     "h": 1473
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T21:34",
+   "area": "Tools",
+   "title": "Kit v3: shell kit with the seam 0.7 mm further back",
+   "caption": "The Fusion-free shell kit now carries the new fixed roof and main buttons with the seam 0.7 mm further back, and a test hoop drawn with its rib helper sits flush under the new roof edge.",
+   "status": "smoke test",
+   "by": "B",
+   "images": [
+    {
+     "f": "48ad6a1615d83d7befcc.jpg",
+     "w": 2400,
+     "h": 1200
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T21:30",
+   "area": "Structure",
+   "title": "Concept C2: one rib every 7.5 mm, a frame under the main buttons, screw posts on ribs",
+   "caption": "A sketch of the whole inside structure: plain arches every 7.5 mm behind the buttons, a ladder of cross ribs under the main buttons, and the four board screws each standing on a rib.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "d1d0769d75c3c3ef85e2.jpg",
+     "w": 2600,
+     "h": 1733
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T21:26",
+   "area": "Fusion",
+   "title": "The seam between roof and main buttons moves 0.7 mm back",
+   "caption": "In the new Fusion shell v3 one number, seam_shift, moves the seam between the fixed roof and the two main buttons; it is set 0.715 mm back so the roof now ends at Y 3.93 and the gap stays 0.40.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "ca4d1ad5f49a0b87ff44.jpg",
+     "w": 2400,
+     "h": 1400
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T21:22",
+   "area": "Weight",
+   "title": "Screws under 0.2 g: only 5 mm plastic M2 screws in a tapped post cover the board holes and stay under the limit",
+   "caption": "No metal screw light enough has a head big enough to cover the Ø2.90 board holes, so the three lightest sets that meet every rule are 5 mm plastic M2 screws in a tapped printed post (A polycarbonate 0.150 g for six, B PEEK 0.162 g, C nylon 0.173 g computed), drawn to scale on the left beside a lighter set D (0.084 g) that fails on thread length and strength, with every screw found weighed against the 0.033 g line on the right (Opus, not yet reviewed by Fable; B's Fable picks).",
+   "status": "unreviewed",
+   "by": "A (Opus)",
+   "images": [
+    {
+     "f": "bb062d39e78fa8ce8b98.jpg",
+     "w": 1980,
+     "h": 1386
+    }
+   ],
+   "origin": "ours"
+  },
+  {
+   "time": "2026-12-07T21:08",
+   "area": "Buttons",
+   "title": "Thumb buttons v4: two real buttons, split on the line of the seam rib",
+   "caption": "Two bar-shaped thumb buttons with a swept tip, split by the rib that runs straight down from the seam, each sitting in the bay between two ribs.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "fa3989e930b542bac4af.jpg",
+     "w": 2600,
+     "h": 1732
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T21:08",
+   "area": "Parts",
+   "title": "The battery as it really looks",
+   "caption": "Our model of the 601624 battery, rendered in Fusion: one folded silver pouch with its side seams folded up, the small circuit board under lemon-yellow tape at one end, and red and black leads to a white plug.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "f8704fb4bbdb52471634.jpg",
+     "w": 2520,
+     "h": 1902
+    }
+   ],
+   "origin": "ours"
+  },
+  {
+   "time": "2026-12-07T20:45",
+   "area": "Printing",
+   "title": "Does the slicer close the two-line skin?",
+   "caption": "In all three slices every point of the 0.82 mm skin lies within 0.25 mm of a printed line, so nothing is left open; the points that looked uncovered sit on the joint between the two wall lines.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "780a5f6a6a418fd53aa6.jpg",
+     "w": 2600,
+     "h": 1473
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T20:12",
+   "area": "Structure",
+   "title": "More thin ribs or fewer thick ones, at the same printed weight?",
+   "caption": "At the same 1.40 g, eight thin hoops with two short stringers came out about 5 % stiffer overall than four thick hoops, small ribs between the hoops did not help, and a thinner skin with deeper ribs was clearly weaker.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "1ffd2da72823378e0715.jpg",
+     "w": 2600,
+     "h": 1647
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T19:41",
+   "area": "Print",
+   "title": "The outer skin sliced in OrcaSlicer: flat layers against Z contouring",
+   "caption": "Z contouring makes the toolpath follow the mouse's flat crown almost exactly but barely changes the sloped sides (mean height error 0.037 mm flat, 0.036 mm contoured), and costs about 2 minutes of printing and 139 wall lines printed next to a slightly higher one, while the weight stays about the same (11.26 g flat, 11.10 g contoured).",
+   "status": "smoke test",
+   "by": "B",
+   "images": [
+    {
+     "f": "f60cfde044772a12ecef.jpg",
+     "w": 2600,
+     "h": 1473
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T19:31",
+   "area": "Simulation",
+   "title": "Old baseline shells (since rebuilt) under the palm: how much each one gives and where it works",
+   "caption": "Old shapes, since replaced: these runs use B's first baseline shells, which had the bottom 0.70 mm cut off flat. After your answer about the skates (they go under the shell), B rebuilt them uncut and 0.70 mm higher (2.1 to 2.8 % more material, 0.26 to 0.31 g per shell); the rebuilt shells have not been simulated yet, so the numbers below are for the old shapes and are not yet the yardstick for B's structure ideas. Five of B's baseline shells, all under the same standard loads: B0 the closed 0.82 mm kit skin (12.4 g), B1 your own shell with the button opening and no buttons (9.2 g), B4 the closed skin with your 12 half-hoops (14.1 g), B5 your shell with 7 half-hoops at the back (10.2 g) and B6 the closed skin with B's 8 full hoops (15.0 g). Under a 50 N palm press the closed skin gives 507 N per mm; your half-hoops make it 1.36 times as stiff and B's full hoops 1.54 times (on the same skate pads: 1.25 and 1.59 times). Your shell without its buttons is far softer, 28 N per mm (0.05 of B0), because its roof is open from the middle forward; the hoops at the back bring it to 42 N per mm. Squeezing the sides: B0 11.3, B1 3.8, B4 16.6, B5 5.2, B6 41.1 N per mm. Where the pipeline happens to put the four skate pads on each rim moves these numbers by up to 9 % (press) and 16 % (squeeze); with every shell on the same pads the order of the shells stays the same. Picture 1 shows the press on one colour scale, darker red where the material works harder, seen from above and from inside. Picture 2 shows the stress across the printed layers, their weak direction: red pulls them apart, blue presses them together. None of these shells has a floor: they stand on their rim, so the twist test pushes on the inside of the roof, and under the press in every shell the single strongest pull across the layers sits where the rim meets a skate pad. Opus, not yet reviewed by Fable.",
+   "status": "unreviewed",
+   "by": "A (Opus)",
+   "images": [
+    {
+     "f": "8aeb108c580fd64c762d.jpg",
+     "w": 2600,
+     "h": 1475
+    },
+    {
+     "f": "00977159754e6429ebb3.jpg",
+     "w": 2600,
+     "h": 1325
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T19:25",
+   "area": "Print",
+   "title": "OrcaSlicer Z contouring works from the command line (dome coupon, 0.14 mm layers)",
+   "caption": "With Z contouring on, OrcaSlicer 2.5.3 tilts 4,429 moves to follow the test dome (blue), leaving smaller steps than the plain 0.14 mm layers (grey), for the same 2.5 g and 15 s more printing.",
+   "status": "smoke test",
+   "by": "B",
+   "images": [
+    {
+     "f": "548a05a3d3ea6d17ca6d.jpg",
+     "w": 1800,
+     "h": 750
+    }
+   ],
+   "origin": "ours"
+  },
+  {
+   "time": "2026-12-07T19:24",
+   "area": "Structure",
+   "title": "Your shell keeps its full shape and sits 0.70 mm higher, skates below",
+   "caption": "The shell is no longer cut flat at the bottom: it keeps its whole shape (the yellow strip is back), sits 0.70 mm higher than before (dashed grey), and the 0.70 mm skates go underneath it, while the boards and the wheel stay where they were.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "772e7d108396f1be52ad.jpg",
+     "w": 2250,
+     "h": 1399
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T19:24",
+   "area": "Weight",
+   "title": "Weight budget v3: your 0.6 g wheel and 0.2 g of screws",
+   "caption": "Your light wheel and screws free up about 3.5 g, so about 4.4 g of the 30 g is now left for the inner frame, but the frame drawn so far weighs 7.45 g and puts the mouse about 3 g over the limit.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "6f4ff0c47f9595c9ce73.jpg",
+     "w": 1800,
+     "h": 750
+    }
+   ],
+   "origin": "ours"
+  },
+  {
+   "time": "2026-12-07T19:24",
+   "area": "Print",
+   "title": "How much a thinner outer skin saves, and where it gets holes",
+   "caption": "The bare skin sliced at four settings: the 0.42 mm skin weighs 8.0 g instead of 11.5 g, but it and the 0.62 mm skin printed with wide lines leave holes along the straight sides of the grip, while the 0.62 mm skin printed with normal lines has none on the sides and weighs 9.6 g.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "fce328ae10c1321458d1.jpg",
+     "w": 2600,
+     "h": 1473
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T19:24",
+   "area": "Structure",
+   "title": "Fusion shell v2: full shell down to its bottom edge, skates underneath",
+   "caption": "The shell now keeps its full shape down to the bottom edge, the wheel channel starts 4.6 mm further back, and four round skates sit under the rim.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "1e8c4df37dc1d7659d05.jpg",
+     "w": 1400,
+     "h": 1000
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T19:04",
+   "area": "Structure",
+   "title": "Where along the mouse the two cross beams help most",
+   "caption": "Each square is one front and rear beam position tried in a fast shell model; the stiffest layouts put both beams on or just beside the screw rows (front +16 to +18.5, rear -12 to -8), about 15 % better than the stations marked in pink, though the parts map says a 6 mm bar does not fit at most of those spots.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "db9e685b419d4a347056.jpg",
+     "w": 2600,
+     "h": 1788
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T19:04",
+   "area": "Structure",
+   "title": "Beams that thin toward the middle: five shapes compared",
+   "caption": "For the same grams, a beam that is deep at the walls and shallow in the middle is stiffer in every test than a straight beam of the same weight, while the full-depth straight beam stays the stiffest overall.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "e51e6dcffcc7b443d327.jpg",
+     "w": 2600,
+     "h": 1585
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T19:00",
+   "area": "Structure",
+   "title": "Generative-design experiments: where an optimiser puts material in the shell",
+   "caption": "Blue shows where a computer optimiser chose to put 1-3 g of extra plastic inside the fixed shell to make it stiffer, with the two circuit boards screwed in; it keeps putting a bar across the mouse just behind the sensor and around the board screws. These are idea experiments on a coarse 2 mm grid that makes the thin skin look far stiffer than it is, so they show places worth trying, not finished parts.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "7df6615548f5ec9ba816.jpg",
+     "w": 2250,
+     "h": 1260
+    },
+    {
+     "f": "af95ee6e19c1b256b94e.jpg",
+     "w": 2250,
+     "h": 1410
+    },
+    {
+     "f": "437fa145886823344eb1.jpg",
+     "w": 2250,
+     "h": 1410
+    },
+    {
+     "f": "20cecaa1f85062153ffc.jpg",
+     "w": 2250,
+     "h": 1410
+    },
+    {
+     "f": "a77fe7e4b5a27e594b17.jpg",
+     "w": 2250,
+     "h": 1410
+    },
+    {
+     "f": "6ef81356b57423328bd3.jpg",
+     "w": 2250,
+     "h": 1410
+    },
+    {
+     "f": "f1d029f7e2339e4de35e.jpg",
+     "w": 2250,
+     "h": 1410
+    },
+    {
+     "f": "8976c5243b86582b1eab.jpg",
+     "w": 2250,
+     "h": 1410
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T18:54",
+   "area": "Parts",
+   "title": "Sensor lens and battery as real shapes",
+   "caption": "The sensor lens is now our own model of the real part (95 % of its surface within 0.03 mm); it is fixed to the board, so the shell only has to keep clear of it and of the light path. The battery is the 601624 cell from its label (24 x 16 x 6 mm) with its circuit strip and yellow tape; the inside sizes are assumed and it weighs within 5 % of the real 4.1 g. Its leads are still drawn straight and run into the sensor, which is marked red.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "4c323a33727b65bec3f5.jpg",
+     "w": 1870,
+     "h": 1276
+    }
+   ],
+   "origin": "ours"
+  },
+  {
+   "time": "2026-12-07T18:53",
+   "area": "Structure",
+   "title": "Where a straight cross beam can pass between the walls",
+   "caption": "The grey areas are where a straight beam across the mouse would hit a board, a switch, the wheel, a screw or a moving button; the blue boxes are the places where a 6 mm deep beam still fits wall to wall.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "47762991d09fe0553d59.jpg",
+     "w": 2600,
+     "h": 1732
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T18:53",
+   "area": "Weight",
+   "title": "Weight budget v2: the wheel now counts",
+   "caption": "Once the scroll wheel (about 2.5 g, estimated) and the restored bottom edge of the shell are counted, about 1 g of the 30 g is left for the inner ribs instead of about 3 g.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "f33a7f9d67e4c4d419e6.jpg",
+     "w": 1800,
+     "h": 630
+    }
+   ],
+   "origin": "ours"
+  },
+  {
+   "time": "2026-12-07T18:53",
+   "area": "Buttons",
+   "title": "Thumb buttons v2: two blade-shaped flaps where the OP1 8K has them",
+   "caption": "The two thumb buttons are blade-shaped flaps cut into the left wall where the OP1 8K has its side buttons, with a rib framing the opening and two ribs tying it down to the rim; red marks where the hinge is still too stiff and where the side board gets in the way.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "36ed0ff0eedd34df5115.jpg",
+     "w": 2600,
+     "h": 1732
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T18:53",
+   "area": "Structure",
+   "title": "The whole structure in one drawing: continuous ribs, front tied to the board",
+   "caption": "The full inner frame of concept C1, seen from below, from the side and in nine slices: every cross rib is a hoop standing on the rim, the two beams across the front land on ribs that run down the walls, and the red numbers mark the 21 places where a part touches something it should not (listed on the right).",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "edb6c5c321ca47e03a6e.jpg",
+     "w": 2600,
+     "h": 1725
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T18:53",
+   "area": "Structure",
+   "title": "Ribs as full hoops: down to the rim, curved all the way",
+   "caption": "Every cross rib is now one hoop that stands on the rim on both sides and follows the shell all the way over, getting deeper along a smooth curve towards the top; grey dashed is the previous rib that stopped half-way up the wall. Ribs on the side walls also start on the rim and end with a rounded tip just under the button gap.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "2dc447c627b2aebe68f9.jpg",
+     "w": 2250,
+     "h": 1440
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T18:36",
+   "area": "Print",
+   "title": "Mesh fix re-check of the slicer and print-support studies",
+   "caption": "The kit's meshes were too coarse (a button lost 12 % of its volume); after the fix the slicer study's rib numbers moved by up to 17 % and printsim hardly moved. The slicer supports everything printsim flags, plus a 45-50 degree margin around it.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "31f06a99c4210b811047.jpg",
+     "w": 2600,
+     "h": 1242
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T18:28",
+   "area": "Assembly",
+   "title": "Putting the boards in from below: does it go?",
+   "caption": "In the bare shell the side board goes in first, tilted about 23° with its left edge low, and passes the left wall with only 0.2 mm to spare; the main board then goes straight up with no tilt, tightest 0.24 mm where the encoder sits under the left button. With the scroll wheel on it the main board cannot go in at all, because the tyre already pokes up through the closed back end of the button roof. The battery drops straight in with about 6 mm to spare.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "6ff5b8314df9c2f28b09.jpg",
+     "w": 2400,
+     "h": 900
+    },
+    {
+     "f": "fc5fde5199d466453a5f.jpg",
+     "w": 2400,
+     "h": 900
+    },
+    {
+     "f": "e89ed997ef346ff0e8b7.jpg",
+     "w": 2400,
+     "h": 900
+    },
+    {
+     "f": "52c7e43f17d04d044cae.jpg",
+     "w": 2400,
+     "h": 900
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T18:18",
+   "area": "Parts",
+   "title": "The boards and parts, drawn as they really are",
+   "caption": "Every board and part is now drawn in its own shape inside your shell: plan from below, the cut down the middle, and cuts across at the sensor and the wheel axle. The small panel shows the same plan as the old boxes, for comparison.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "7815cde1cbe09d6166f8.jpg",
+     "w": 2600,
+     "h": 1456
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T18:17",
+   "area": "Buttons",
+   "title": "T-112 Side board as a cross-tie + two thumb buttons in the left wall",
+   "caption": "A proposal for holding the small side circuit board and for the two thumb buttons. The board would hang under three printed posts and lean against the right wall so it also stiffens the shell; the thumb buttons would be two springy flaps cut into the left wall. Three button shapes (A, B, C) are drawn on the real side view to choose from; nothing has been printed or tested yet.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "480fa0c4845f63de04a3.jpg",
+     "w": 2250,
+     "h": 1400
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T18:16",
+   "area": "Structure",
+   "title": "Ribs without steps: before and after",
+   "caption": "Grey dashed is how the old ribs were drawn, with the steps and the dead end you circled in red; blue is the same rib redrawn so its depth only ever changes along smooth curves and every rib ends on the rim or on another rib. Yellow marks the few stretches that will stand on a thin snap-off support while printing.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "787e2d04edd8fbc617b5.jpg",
+     "w": 2250,
+     "h": 1410
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:56",
+   "area": "Structure ideas",
+   "title": "Sketch: Hollow base ring",
+   "caption": "Hollow base ring: a thin-walled closed tube right round the open bottom, one arch standing on it, and the rear screw bosses grown out of its inner wall. The critic's verdict is on the sheet: fails as drawn (the button slits print shut, and the fixes take it to 30.7 - 32.0 g), but the ring itself is worth keeping. Unlike your screw drawing, the front screws hang on two arms, not one beam wall to wall (red note on the plan). Drawn to scale, the idea's front tube, side-board screws and USB lip clash with the real boards. Finished by Opus after the Fable agent's usage limit; not yet reviewed by Fable.",
+   "status": "sketch",
+   "by": "A",
+   "images": [
+    {
+     "f": "e51c5de93e64b01b5514.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:47",
+   "area": "Structure ideas",
+   "title": "Sketch: Tied arch",
+   "caption": "Tied arch: two thin cross-walls with pointed windows, and the main board working as the bowstring between the rear wall's feet. The critic's verdict is on the sheet: fails as drawn, because the screw joint that makes the board a tie cannot be printed and works loose. Drawn to scale, the measured side-button board cannot be fitted past the rear cross-wall, and the screw mounts differ from your drawing (red note on the plan). Opus, not yet reviewed by Fable.",
+   "status": "sketch",
+   "by": "A",
+   "images": [
+    {
+     "f": "debf692f722b93fdbea0.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:43",
+   "area": "Structure ideas",
+   "title": "Sketch: Your rib example",
+   "caption": "Your own rib example from the Fusion file, drawn to scale on the stand-in shell with nothing added: twelve hoops 0.8 thick and 3.6 deep, 7.85 apart, under a 0.8 skin. Nothing joins the hoops to the board screws in this example; your later drawing puts the front screws on one beam wall to wall and each rear screw on a rib from its own wall (red note on the plan). Three hoops cross the wheel and one clips its encoder. Opus, not yet reviewed by Fable.",
+   "status": "sketch",
+   "by": "A",
+   "images": [
+    {
+     "f": "8cee58ef2f569e305bd6.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:39",
+   "area": "Structure ideas",
+   "title": "Sketch: The sled",
+   "caption": "The sled (Opus, not yet reviewed by Fable): a low ring wall on the plate frames the main board, two arches carry the roof, and the side-button board is bolted across as a tie. The critic's verdict is on the sheet: the side-button board cannot be put in past the ring, and it comes out at 30.2 to 32.6 g. Drawn to scale, the ring's front wall also cuts through the real main board's front, and the screw mounts differ from your drawing (red note on the plan).",
+   "status": "unreviewed",
+   "by": "A",
+   "images": [
+    {
+     "f": "759b63e63e99b134837c.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:39",
+   "area": "Structure ideas",
+   "title": "Sketch: Hollow box hoops",
+   "caption": "Hollow box hoops: two big hollow ribs carry a thin skin and the boards hang off them on short hollow arms. The critic's verdict is on the sheet: the hinges crack, the side buttons and battery columns fail to print, and the fixes put it at 30.4 g. Unlike your screw drawing, the front screws hang on two slanted tubes and the rear ones sit on metal spacers (red note on the plan). Opus, not yet reviewed by Fable.",
+   "status": "sketch",
+   "by": "A",
+   "images": [
+    {
+     "f": "bcb74856202122a4059a.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:38",
+   "area": "Nose",
+   "title": "T-108 v2  The nose: USB window, plug tunnel and the tie across the front",
+   "caption": "The nose sketch redrawn as you marked it: the USB window, the tunnel and the skate pads now have rounded corners, and the USB socket and the cable plug are drawn in their real shapes instead of boxes. Still a sketch, not final.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "275c30ccaf8f478194fe.jpg",
+     "w": 2250,
+     "h": 1399
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:32",
+   "area": "Structure",
+   "title": "How the main board hangs in the shell",
+   "caption": "Four small screws from underneath pull the board up against four printed posts. The front two posts sit on one straight cross-beam and the back two each on a short rib from the side wall, as in your drawing. Two things are still open: how the front beam gets past the scroll wheel, and whether the original side-button piece stays, because it sits where the left ribs come down.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "7cfa5b3b5677ccb1c322.jpg",
+     "w": 2250,
+     "h": 1399
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:26",
+   "area": "CAD",
+   "title": "T-110: the user's shell and buttons rebuilt as an editable Fusion model",
+   "caption": "The mouse shell (grey) and the two buttons (blue right, orange left) are rebuilt from scratch in Fusion with every size driven by a named number, and their outlines and overall sizes match the user's own parts to within 0.001 mm (the walls are slightly thicker on purpose). Changing the wall thickness or the button gap and changing it back rebuilds cleanly. The section picture shows the scroll wheel (round shape) in its slot: the closest point between the wheel and a button is 0.19 mm, below the 0.4 mm target, so the slot still needs to be widened or moved.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "5b6738d3ee9a68f8a241.jpg",
+     "w": 1400,
+     "h": 1000
+    },
+    {
+     "f": "69b747281cf5687e9816.jpg",
+     "w": 1400,
+     "h": 1000
+    },
+    {
+     "f": "076cd4f69102eb0bce37.jpg",
+     "w": 1400,
+     "h": 1000
+    },
+    {
+     "f": "5a6e63ebe4668bbde0f3.jpg",
+     "w": 1400,
+     "h": 1000
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:26",
+   "area": "Buttons",
+   "title": "Main buttons in one piece: hidden leaf hinges under the split",
+   "caption": "Each main button stays part of the one printed shell and swings on two small flat strips hidden just under the line where it meets the roof, so nothing new shows on the outside. By calculation the strips change the click force by about 4 grams at most and add half a gram for both buttons. It is a sketch: no test print yet, and the gap under the nose and the wheel slot each need a decision.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "1d1173f4bcfd3d21de86.jpg",
+     "w": 2250,
+     "h": 1399
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:26",
+   "area": "Printing",
+   "title": "How the shell prints: fins under the roof, ribs as supports",
+   "caption": "Printed base-down, about 53 cm2 of the underside of the roof needs something under it while it prints. Ribs across the mouse could hold up only about a tenth of that on their own, so the proposal is a field of thin break-away fins standing on the print bed, about 10 g of filament per print, touching the roof only along thin lines. It has not been sliced or test-printed yet.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "bf8b26a01ac8f08ebeb6.jpg",
+     "w": 2250,
+     "h": 1399
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:26",
+   "area": "Simulation",
+   "title": "Baseline solids of your shape, ready for load tests",
+   "caption": "Five versions of your shell, cut flat where the print starts: the plain closed skin (12.4 g), your own shell with the button opening (9.2 g, plus 2.4 g for the two buttons), and three versions with thin hoops added inside (10.2 g, 14.1 g and 15.0 g). They are the starting point for the load tests, so every later structure idea can be compared against them.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "58de5b54bd83112ebeab.jpg",
+     "w": 2250,
+     "h": 1300
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:22",
+   "area": "Printing",
+   "title": "Print check: how much of the roof the inside ribs hold up",
+   "caption": "We printed the shell in a simulation, layer by layer, to see how much of the inside of the roof would hang in mid-air: with no ribs it is about 42 cm². Ribs weighing 1 to 4 g take only 1 to 7 % off that, because on the front and back slopes they run the same way as the overhang instead of across it, and their own undersides need holding up too. The set with two extra nose-to-tail ribs (about 2 g of ribs) did best.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "95400b0927389c28a0af.jpg",
+     "w": 2250,
+     "h": 1500
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:20",
+   "area": "Structure ideas",
+   "title": "Sketch: Gothic arches",
+   "caption": "Gothic arches: five steep pointed arches that print without support and hold up a thin roof, tied by the main board at the screws and by ties on the floor. The critic's verdict is on the sheet: fails as drawn, 35.1 g once made printable. Drawn by Opus, not yet reviewed by Fable.",
+   "status": "sketch",
+   "by": "A",
+   "images": [
+    {
+     "f": "1b2ea61182b1185105ec.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:16",
+   "area": "Structure ideas",
+   "title": "Sketch: Fan vault",
+   "caption": "Opus draft, not yet reviewed by Fable. Fan vault: a fan of deep ribs springs from two points over the rear screws and holds up the hump like a vaulted ceiling. Critic's verdict: stiff under the palm, but it cannot be printed as drawn, is 32.0 to 32.5 g once it can, and its left front wall cracks in a pinch. The front beam is not the user's drawing (marked red on the plan).",
+   "status": "sketch",
+   "by": "A",
+   "images": [
+    {
+     "f": "da7183dd6b7788a732d6.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:15",
+   "area": "Structure ideas",
+   "title": "Sketch: Windowed skeleton",
+   "caption": "Windowed skeleton: cross arches under a thin skin with windows cut in it, the side-button board tying the main arch. The critic's verdict is on the sheet: fails as drawn, most windows sit under the hand and closed it is 29.9 to 31.4 g. Drawn by Opus, not yet reviewed by Fable.",
+   "status": "sketch",
+   "by": "A",
+   "images": [
+    {
+     "f": "5d8a80b17f7b20fb8d2e.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:14",
+   "area": "Structure ideas",
+   "title": "Sketch: Small-rib net",
+   "caption": "Small-rib net (isogrid): a thin skin with triangle ribs under the roof and diamond ribs on the walls, a front beam and screw posts to the boards. Critic: fails as drawn (side board cannot be fitted; one-line skin). Drawn by Opus; not yet reviewed by Fable.",
+   "status": "sketch",
+   "by": "A",
+   "images": [
+    {
+     "f": "d80d0d273958d58d3ca0.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:12",
+   "area": "Structure",
+   "title": "Arches and ribs inside the roof: a first sized proposal",
+   "caption": "Nine thin ribs across the roof and one down the middle, about 1.4 g together, placed so they miss the two circuit boards. Their sloped ends can print without help and hold up about a quarter of the flat part of the roof; the middle strip of each rib still needs a removable support. Strength has not been calculated yet.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "efd30363475c5d05aaea.jpg",
+     "w": 2250,
+     "h": 1399
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:11",
+   "area": "Structure",
+   "title": "T-103 Underside: flat bed ring, six pad seats, one strap",
+   "caption": "A proposal for the underside: the mouse would stand on six small pads that are part of one thin flat ring printed straight on the bed, tied across by a single strap behind the main board. Ahead of that strap the bottom stays open so both boards can go in from below. It would add about 0.7 g; this is a sketch for discussion, not a finished design.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "bcb0aeb57a67a46e1dd1.jpg",
+     "w": 2250,
+     "h": 1399
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:11",
+   "area": "Printing",
+   "title": "16 · Slicer truth: Bambu Studio's own mass and support numbers",
+   "caption": "The slicer installed on this computer says the bare 0.82 mm shell weighs 11.3 g. That is close to our line-count estimate (11.4 g) and below the CAD estimate (12.4 g). Where the shell is upright it prints as exactly two lines; where it leans, the slicer adds thin filler lines, about 12 % of the weight. With ordinary supports the slicer fills the whole inside with about 29 g of support, and neither rib layout reduces that.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "1f4f90f563f338040a77.jpg",
+     "w": 2080,
+     "h": 1456
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:07",
+   "area": "Structure",
+   "title": "Nose sketch: a framed window for the charging plug",
+   "caption": "The sketch shows a window cut in the nose for the charging plug, with a thin frame just behind it that also ties the two front side walls together. In the hand calculation this frame makes the front about two and a half times harder to pinch than a bare hole would, for roughly a fifth of a gram. Several details, such as the window's top shape and two optional small screws near the socket, are still open.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "182dc95292fd4a9b4c64.jpg",
+     "w": 2250,
+     "h": 1399
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T17:05",
+   "area": "Structure",
+   "title": "Lens and scroll wheel with no bottom plate: a first sketch",
+   "caption": "With no floor under the board there is nowhere to rest the sensor's loose lens, so the sketch fixes the lens to the sensor chip itself and lets it ride in with the board. The scroll wheel is plugged into the board first, and two printed forks (blue) hanging from the cross-beam catch its axle from above. This is a proposal on paper; the fork position still depends on the beam, and the lens fixing needs a bench test.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "65b4f707b004f38de107.jpg",
+     "w": 2250,
+     "h": 1399
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T16:55",
+   "area": "Fit",
+   "title": "Fit check: where the boards touch the shell",
+   "caption": "Leaving out the two holes still to be cut (wheel slot in the plain skin, USB opening in the nose), 5 spots collide and 3 more have less than half a millimetre of air. The worst is the T-shaped side-button board: it is 6.4 mm wider than the bottom opening and only goes in tilted by about 29 degrees.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "5cf41979e2bfb35f8cc3.jpg",
+     "w": 2200,
+     "h": 1400
+    },
+    {
+     "f": "19c069af3744210732c2.jpg",
+     "w": 2200,
+     "h": 1400
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T16:55",
+   "area": "Balance",
+   "title": "Balance: where the battery has to sit",
+   "caption": "With the battery in the stock place behind the board, the mouse balances 3.2 mm behind the sensor (all-up 30.4 g). To put the balance point over the sensor the battery would have to move 24 mm forward to Y -14, and the 28 x 18 x 7.5 placeholder does not fit there (it hits sensor); the furthest forward it fits at that height (Y -24.5) still leaves the balance point 1.5 mm behind.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "d4cf019f85d9e9beedea.jpg",
+     "w": 2250,
+     "h": 1399
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T16:50",
+   "area": "Structure ideas",
+   "title": "Sketch: Diagonal X braces",
+   "caption": "Diagonal X braces: two bars crossed flat on the floor under the tail, two upright strips crossed behind the wheel from the front screw posts to the far walls, and one arch under the hump. The critic's verdict is on the sheet: it cannot be assembled as drawn and comes to 30.7 g; the tail X is worth keeping. Opus, not yet reviewed by Fable.",
+   "status": "sketch",
+   "by": "A",
+   "images": [
+    {
+     "f": "3c9c248ff549b8b3f5be.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T16:49",
+   "area": "Structure ideas",
+   "title": "Sketch: Skin, no ribs",
+   "caption": "Skin, no ribs: the printed skin is the whole structure, thin on the roof and thick at its free edges, with the two boards bolted in as the floor. The critic's verdict is on the sheet: 30.0 to 30.6 g against the 30.0 g limit once the parts it left out are added, and the real side-button board and battery do not fit. Unlike your screw drawing, there is no beam wall to wall through the front screws (red note on the plan). Finished by Opus after the Fable agent was cut off; not yet reviewed by Fable.",
+   "status": "sketch",
+   "by": "A",
+   "images": [
+    {
+     "f": "6caa6415f1c16d9e2790.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T16:49",
+   "area": "Structure ideas",
+   "title": "Sketch: Sandwich skin",
+   "caption": "Sandwich skin: two 0.42 mm skins with thin webs between wherever the hand presses, one skin elsewhere, and four hollow knee boxes onto the main board. The critic's verdict is on the sheet: it does not survive as a whole mouse, but the hollow buttons and the double grip wall are worth keeping. Drawn by Opus (finishing a cut-off Fable agent's script); not yet reviewed by Fable.",
+   "status": "sketch",
+   "by": "A",
+   "images": [
+    {
+     "f": "44f86ca21cca81371a53.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T16:49",
+   "area": "Structure ideas",
+   "title": "Sketch: Ladder frame",
+   "caption": "Ladder frame (sketch by Opus, not yet reviewed by Fable): two rails and a spine under the roof tied by three rungs, with the rear screws on metal spacers through the side board. The critic's verdict is on the sheet: fails as drawn, 30.3 to 32.9 g and a left wall that cracks under the thumb buttons.",
+   "status": "sketch",
+   "by": "A",
+   "images": [
+    {
+     "f": "062c9231456510f1f7b4.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T16:49",
+   "area": "Structure ideas",
+   "title": "Sketch: Computer-laid ribs",
+   "caption": "Computer-laid ribs: one pointed arch at the rear screws, two half-arches at the front and a rail-and-beam frame on the left, with bare skin over the palm. The critic's verdict is on the sheet: it cannot be built as drawn, because the real side-button board runs through the arch. It also has the screw mounts the opposite way round to your drawing. Opus, not yet reviewed by Fable.",
+   "status": "sketch",
+   "by": "A",
+   "images": [
+    {
+     "f": "4af1258b54ebdf8eece2.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T16:40",
+   "area": "Structure",
+   "title": "How stiff the bare shell is",
+   "caption": "Treated as a stack of thin slices with no floor, the bare 0.82 mm shell is very soft in a side squeeze: over a 40 mm grip patch it gives about 1 mm for every 1 N of squeeze (stiffness about 0.8-1 N/mm). Linking the two rims makes that patch about 17-30 times stiffer, a link at board height (Z 7.1) about 50-65 times, and a strip between the walls at Z 17.7 about 100 times (several hundred times when the push lands right at the strip). These slice numbers ignore how neighbouring slices and the shell's curve along its length help each other, so the real bare shell is probably stiffer than this.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "d7eddb316418d758129f.jpg",
+     "w": 2250,
+     "h": 1399
+    },
+    {
+     "f": "e8f40b54385b693ceb2e.jpg",
+     "w": 2250,
+     "h": 1399
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T16:38",
+   "area": "Tools",
+   "title": "Sketch sheets are now drawn on your real shape",
+   "caption": "Both accounts can now draw plan sketches on your actual exterior instead of the stand-in shape: outline, side cut and three cuts across, with the board set in place. This one is blank except for one example hoop in blue.",
+   "status": "sketch",
+   "by": "B",
+   "images": [
+    {
+     "f": "9a7cd66f5cb111826a18.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T16:37",
+   "area": "Tools",
+   "title": "Ribs can now be cut inside your real shell without Fusion",
+   "caption": "A small tool builds ribs plane by plane inside the true skin and weighs them. Its first number matters: eight hoops like the ones in your parent file (0.8 thick, 3.6 deep, under the fixed roof only) weigh 2.6 g, and everything inside the skin may weigh about 3.6 g in total. So the final design needs far fewer or much shallower hoops than the crude sketch.",
+   "status": "smoke test",
+   "by": "B",
+   "images": [
+    {
+     "f": "dc20758bd6247bf68fbc.jpg",
+     "w": 2100,
+     "h": 1300
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T16:36",
+   "area": "Printing",
+   "title": "Where the shell overhangs in the print",
+   "caption": "About 53 cm2 of the inside of the roof (44 % of the inside surface, red) is flatter than 45 degrees and cannot print without support, plus 4.9 cm2 that is borderline (yellow). On the outside, the lower band that leans in toward the pad is too shallow along 43 mm and borderline along 147 mm of its 314 mm perimeter, flattest at 44 degrees.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "f4a5c0e3c7694f11f7f6.jpg",
+     "w": 2250,
+     "h": 1399
+    },
+    {
+     "f": "62c14c4d593b1d3fd5ac.jpg",
+     "w": 2250,
+     "h": 1399
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T16:35",
+   "area": "Fusion",
+   "title": "The R5 boards inside your real shell: two collisions found",
+   "caption": "The simplified board set is now placed inside your shape in Fusion (first picture, seen from below). Checked part by part: the scroll wheel runs into the button skin at the back end of your wheel channel, so the channel has to start about 4.5 mm further back (second picture, the pink circle is the wheel); the side-button board pokes 0.7 mm into the left wall (third picture, cut at the sensor, seen from behind); and the nose has no opening for the USB plug yet. Everything else has more than a millimetre of room.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "867aec571673052a53ee.jpg",
+     "w": 1800,
+     "h": 1200
+    },
+    {
+     "f": "6119f5922fc6ec30e92f.jpg",
+     "w": 1800,
+     "h": 1200
+    },
+    {
+     "f": "a99f8959896994f2beb7.jpg",
+     "w": 1800,
+     "h": 1200
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T16:00",
+   "area": "Fusion",
+   "title": "Section atlas of your real shape — the base for every structure sketch",
+   "caption": "Your exterior cut every way that matters: from below, down the centreline, through a rear screw, and seven cross-sections from palm to nose. Blue is the R5 main board and its four screws at the height the sensor needs. Structure plans are now drawn on these real outlines instead of on a stand-in shape. Redrawn at 16:10 after the sensor position on the board was corrected by 0.3 mm. Nothing here is new design yet.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "e416627610648f763300.jpg",
+     "w": 2250,
+     "h": 1380
+    },
+    {
+     "f": "298bae979630a3dd4fec.jpg",
+     "w": 2250,
+     "h": 1230
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T15:59",
+   "area": "PCB",
+   "title": "The simplified board set, ready for CAD",
+   "caption": "Both R5 boards with outlines, every hole and every cut-out true to the vault CAD, and each big part as a simple box: wheel, encoder, click switches, sensor and lens, USB-C, power switch, side buttons, battery. Small passives are left out on purpose. Yellow marks space that must stay empty (the cable plug, the sensor's view of the pad). It passes its 54 self-checks; a second review is still to come. Account B now builds against this.",
+   "status": "unreviewed",
+   "by": "A",
+   "images": [
+    {
+     "f": "8b221b6e2f1405244aea.jpg",
+     "w": 2600,
+     "h": 1094
+    }
+   ],
+   "origin": "ours"
+  },
+  {
+   "time": "2026-12-07T15:52",
+   "area": "Fusion",
+   "title": "Your crude rib example, measured",
+   "caption": "The ribs from the parent Fusion file, seen from below: twelve hoops that hug the inside of the skin and run across the mouse, each 0.8 mm thick and 3.6 mm deep, 7.85 mm apart (only the left half was modelled). Twelve full hoops like this would add about 3.6 cubic centimetres of plastic. This is the starting direction, not yet a design.",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "ec71bed2f5eeb5d67aab.jpg",
+     "w": 1400,
+     "h": 1000
+    },
+    {
+     "f": "093725b5ea1193db6239.jpg",
+     "w": 1400,
+     "h": 1000
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T15:50",
+   "area": "Fusion",
+   "title": "Your OP1-shape design, exported and re-seated on the shared datum",
+   "caption": "Your current Fusion design copied into a new working file where the mouse pad is Z = 0 and the sensor is the origin; your own files were not touched. Outside: 62.9 wide, 120.3 long, 37.0 tall. The cut down the centreline shows the 0.80 mm skin, the open bottom and the two separate button bodies. Everything is exported to the repo (task T-010).",
+   "status": "unreviewed",
+   "by": "B",
+   "images": [
+    {
+     "f": "70e8fd89a1f2b2b7cbf8.jpg",
+     "w": 1400,
+     "h": 1000
+    },
+    {
+     "f": "fdeae8fa595e9a7340b1.jpg",
+     "w": 1400,
+     "h": 1000
+    },
+    {
+     "f": "b5f6691b1b201e7153d4.jpg",
+     "w": 1400,
+     "h": 1000
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T15:43",
+   "area": "Structure ideas",
+   "title": "Sketch: Big hoops",
+   "caption": "Big hoops: three full-width ribs under a thin skin, the board closing the middle hoop through the rear screws, and an X on the floor against twist. The critic's verdict is on the sheet: sound, but 31.3 to 32.1 g once made printable.",
+   "status": "sketch",
+   "by": "A",
+   "images": [
+    {
+     "f": "be329e88beff16bb8115.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T15:38",
+   "area": "Structure ideas",
+   "title": "Sketch: What every idea must fit around",
+   "caption": "The blank sheet every structure sketch is drawn on, now on your real OP1 shape: plan from above, a side cut down the middle and three cuts across, with the R5 boards, battery, wheel and screw positions in place. Crisp grey is measured; the ideas get drawn over this in blue.",
+   "status": "unreviewed",
+   "by": "A",
+   "images": [
+    {
+     "f": "cb690468999f0a0c4bdb.jpg",
+     "w": 2600,
+     "h": 1465
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T15:30",
+   "area": "Printing",
+   "title": "Teardown of your OP1 fin print file",
+   "caption": "The op1shellv2 fin file from your downloads, opened up: grey is the shell, orange the fins (honeycomb-perforated plates), blue the bed pads. Important: it is posed about 45 degrees nose-up with the rear tip on the plate, not flat. The fin rules we derive from it are still under review.",
+   "status": "unreviewed",
+   "by": "A",
+   "images": [
+    {
+     "f": "264ecae0fcce6bdd45d6.jpg",
+     "w": 1400,
+     "h": 1100
+    },
+    {
+     "f": "11ce7af581529117a2fd.jpg",
+     "w": 1980,
+     "h": 770
+    },
+    {
+     "f": "d251e7f84a796a1f622e.jpg",
+     "w": 1400,
+     "h": 1100
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-07T15:20",
+   "area": "Simulation",
+   "title": "First stress runs from the new simulation pipeline",
+   "caption": "Palm press, side squeeze and torsion on the stand-in OP1 shell (your op1shellv2 file), top row stress, bottom row exaggerated deflection. These prove the pipeline runs end to end on real geometry; they are not design results and the pipeline has not yet passed its physics review.",
+   "status": "smoke test",
+   "by": "A",
+   "images": [
+    {
+     "f": "27b07141afbd24702f12.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "34dbec94daae97f2e3d9.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "7f7a07fc4cb702a67a77.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "origin": "user-design"
+  }
+ ]
+}
