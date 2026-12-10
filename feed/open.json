@@ -1,7 +1,447 @@
 {
  "v": 2,
- "sealed_entries": 25,
+ "sealed_entries": 46,
  "entries": [
+  {
+   "time": "2026-12-09T18:05",
+   "area": "simulation",
+   "title": "B's board hold, run as faces that only push",
+   "caption": "B's faces win back the squeeze that screws which only clamp would lose, and add about 40 % where the fingers sit at Y +7.45, as B's own model found. The twist stays a third below today's six screws, and the board then pushes about 10 N into one rear bracket, which first reaches its strength at about 6 N a corner instead of 9. Opus, not yet reviewed by Fable.",
+   "status": "unreviewed",
+   "by": "A (Opus)",
+   "images": [
+    {
+     "f": "fb6cce3803770208f55c.jpg",
+     "w": 2000,
+     "h": 1120
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T17:35",
+   "area": "simulation",
+   "title": "Holding the boards by their edges: sensor, finger place, play, bowing",
+   "caption": "Four follow-ups. Holding the side board's edges cuts the sensor's dip in a squeeze from 0.13 to 0.03 mm. The big stiffness gain is only where the fingers line up with the stem. 0.05 mm of play at the stem loses most of it. The stem bows below the design squeeze only if its right end is free to lift. Opus, not yet reviewed by Fable.",
+   "status": "unreviewed",
+   "by": "A (Opus)",
+   "images": [
+    {
+     "f": "df5475c2f43cc018c647.jpg",
+     "w": 1760,
+     "h": 1265
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T17:15",
+   "area": "simulation",
+   "title": "How the main board is held: pins, clamp-only screws, corner stops",
+   "caption": "Twist stiffness depends on something stopping the main board from turning in its own plane: the rear screw seats gripping, or ribs that grip the board's edges. Corner stops that only push do not do it, and with clamp-only screws they leave the board nearly loose.",
+   "status": "unreviewed",
+   "by": "A (Opus)",
+   "images": [
+    {
+     "f": "fa4bd29aa8e793ed0d11.jpg",
+     "w": 1710,
+     "h": 1035
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T16:41",
+   "area": "simulation",
+   "title": "Ribs to the boards' edges: study checked",
+   "caption": "An independent check of the ribs-to-board study re-derived its numbers. They stand. The squeeze at which the right wall first touches the side board's stem moves from 22 to 24 N a side, and the stem's bowing estimate widens to 17-41 N.",
+   "status": "unreviewed",
+   "by": "A (Opus)",
+   "images": [
+    {
+     "f": "26955075d582a28afe10.jpg",
+     "w": 1760,
+     "h": 2420
+    },
+    {
+     "f": "7b0a1a5adc8370c32b6c.jpg",
+     "w": 1760,
+     "h": 1716
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T16:32",
+   "area": "Structure",
+   "title": "What joining the ribs to the main board's sides is worth",
+   "caption": "Webs from the walls to the board's edges make the weakest squeeze position 1.4 times firmer, almost all of it from the ribs 68 and 75 mm in front of the tail end; and if the board's screws only clamp, only webs that grip the board keep the twist stiffness.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "ba671dee2e30505a461c.jpg",
+     "w": 2400,
+     "h": 1500
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T16:25",
+   "area": "Structure",
+   "title": "Ribs to the boards' sides: under 10 % at the main board, 3.6 times stiffer in the squeeze at the side-button board",
+   "caption": "The void is there: both long edges of the main board hang free, 4 to 5 mm from the walls, and no rib touches them (yellow). We closed the gap in the simulation with 20 small test webs in the rib planes (blue; not a design). Gripping the main board's edges makes the shell less than 10 % stiffer in any load, because its four screws already draw what that thin board has to give; what the grip does do is take the twisting load off the two rear screw joints, which friction alone is not expected to hold. The big gain is at the side-button board: its stem crosses the mouse at grip height and, joined to both walls, makes the squeeze 3.6 times stiffer even if the joint only bears, as long as the 0.8 mm stem does not bow (it carries 8 N at the 20 N squeeze and would bow at roughly 20 to 40 N). Today the right wall already closes 0.11 of the 0.12 mm gap to that stem's end at 20 N. Linear estimates on two meshes; Fable, not yet reviewed by a second Fable.",
+   "status": "unreviewed",
+   "by": "A (Fable)",
+   "images": [
+    {
+     "f": "7b0a1a5adc8370c32b6c.jpg",
+     "w": 1760,
+     "h": 1716
+    },
+    {
+     "f": "26955075d582a28afe10.jpg",
+     "w": 1760,
+     "h": 2420
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T16:21",
+   "area": "Fusion model",
+   "title": "What the Fusion model is made of today: 613 steps",
+   "caption": "The present Fusion model takes 613 steps, most of them one plane and one sketch per section of the curved ribs and flat heads, 133 rounding steps of which 75 round a single edge, and 161 steps that redraw a shape already there; it will be rebuilt clean.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "b183b9ec2380e384dbd7.jpg",
+     "w": 2400,
+     "h": 1400
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T16:15",
+   "area": "Simulation",
+   "title": "Simulation core, round 5 built: skate pads that press instead of grip, glue that is rigid across a gap",
+   "caption": "Two fixes to the simulation are built and tested on shapes with a known answer: skate pads that press evenly on the mat instead of gripping it (the palm force that holds a pressed plate down now comes out at 98 to 100 % of the true value, before it was 27 to 86 %), and a glue joint that stays rigid across a small gap (within 0.02 % when pulled, today's is up to 42 % too soft). Neither is switched on in the live code yet: the reviewer still has to choose the pad setting, and on three real multi-part mice the new joint trips a safety check that needs a ruling. Fable build, not yet reviewed by a second Fable.",
+   "status": "unreviewed",
+   "by": "A (Fable)",
+   "images": [
+    {
+     "f": "e587db60577e37461032.jpg",
+     "w": 2170,
+     "h": 1204
+    }
+   ],
+   "origin": "ours"
+  },
+  {
+   "time": "2026-12-09T14:35",
+   "area": "Structure",
+   "title": "The circuit boards as ties: 40 % stiffer in the squeeze, but not stronger",
+   "caption": "We screwed the two circuit boards into B's stage-3 shell in the simulation: the shell gets stiffer (about 40 % against squeezing, 2.5 to 3.3 times against twisting) but not stronger, because in the squeeze the load moves into the rear brackets and the stress where the left one meets the wall (red ring) rises by 57 %. The six plastic screws carry at most 7.5 N of pull, far below their strength. The weak point is turning: in a twist the two rear main-board screws would need about 128 N of clamp to stop the board turning on its posts, and a fresh plastic screw is estimated to give 85 N, so by this estimate those two joints turn from about 66 % of the design twist. Palm and rear-corner numbers stand on four pads held flat and level and are upper bounds (linear estimates; Fable build, findings applied and checked by Opus, not yet reviewed by Fable).",
+   "status": "unreviewed",
+   "by": "A (Fable build; findings applied and checked by Opus)",
+   "images": [
+    {
+     "f": "8f4e17637e425bfb73dd.jpg",
+     "w": 2000,
+     "h": 1125
+    },
+    {
+     "f": "ce38cb1f8c4173166145.jpg",
+     "w": 2000,
+     "h": 1125
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T06:06",
+   "area": "Structure",
+   "title": "Can any straight member buckle? Every load, every finger position",
+   "caption": "Read over every load and finger position, only the bar at the back was past the one-third buckling margin; made stockier at the same weight it passes, and short extra legs low on the front walls change almost nothing.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "8e9a55ae3650bd07a5a2.jpg",
+     "w": 2400,
+     "h": 1500
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T06:03",
+   "area": "Structure",
+   "title": "Where a straight bar from wall to wall would fit",
+   "caption": "Checked height by height: behind the present tie a bar only fits high under the roof, at 68 mm only in a 0.4 mm window, and at 75 mm low above the main board; blue is where both boards can still be put in.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "08bff82506337b57e124.jpg",
+     "w": 2400,
+     "h": 1500
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T06:03",
+   "area": "Weight",
+   "title": "Weight with what is still to come: at the 30 g limit",
+   "caption": "With the recorded figures for the wheel holders, the battery seat and the thumb-button springs added, the mouse comes to 30.05 g, so nothing more can be added without taking weight out elsewhere.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "7f631906f9bf69ad93b8.jpg",
+     "w": 1600,
+     "h": 900
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T06:03",
+   "area": "Structure",
+   "title": "Stiffening the front grip zone: what each change buys",
+   "caption": "A low bar 75 mm in front of the tail end lifts the weakest squeeze position from 65 to 92 N/mm for 0.26 g, a tie at 68 mm does the same for 0.33 g, and deeper arch legs reach only 72; none is added until the weight for it is found.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "b9f3d16d7daba6dc0ae1.jpg",
+     "w": 2400,
+     "h": 1700
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T05:33",
+   "area": "Structure",
+   "title": "What a second tie from wall to wall would buy",
+   "caption": "One more tie or bar at a time: behind the present tie it only stiffens the squeeze where it sits, while a low bar 75 mm in front of the tail end, which fits past the boards, lifts the weakest squeeze position from 65 to 92 N/mm for 0.32 g.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "152bf13edd820d5093ff.jpg",
+     "w": 2400,
+     "h": 1700
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T05:33",
+   "area": "Structure",
+   "title": "How firm the skin is under one fingertip",
+   "caption": "Pressed with one fingertip, the shell is firmest on the roof of the hump and softest low on both side walls 60 to 75 mm in front of the tail end, where fingers grip; taking out the three rear arches costs up to 12 % there at the back, halving their depth at most 5 %.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "5b162d1403829dbbbd24.jpg",
+     "w": 2400,
+     "h": 1500
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T05:10",
+   "area": "Structure",
+   "title": "What each member weighs and what the mouse loses without it",
+   "caption": "Each member taken out alone in the test model: the bar at the back holds 47 % of the rear-corner stiffness and the low tie 68 % of the squeeze, while nine members (yellow dots, 0.53 g together) change none of the nine tests by more than 2 %; some of those are there for other reasons, and that is where weight can be found.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "5515ed18c1f25f687b00.jpg",
+     "w": 2400,
+     "h": 1500
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T04:28",
+   "area": "Weight",
+   "title": "Weight at the real layer height: 29.48 g of 30.0 g",
+   "caption": "Sliced at the 0.14 mm layers it will be printed with, the mouse comes to 29.48 g, which leaves 0.52 g for the remaining fillets, the glue and the parts that are not designed yet.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "93d5e452696d402ebb20.jpg",
+     "w": 1600,
+     "h": 900
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T04:28",
+   "area": "Structure",
+   "title": "The structure as it will be modelled, against the present one",
+   "caption": "Stiffer than the present structure in every test, but the side squeeze shows how local that is: about 280 N/mm where the one tie from wall to wall sits and only 64 to 114 N/mm everywhere else, so more members from wall to wall are being looked at.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "5ab6c1adb1aafc0645ea.jpg",
+     "w": 2400,
+     "h": 1350
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T04:28",
+   "area": "Simulation",
+   "title": "B's five baseline shells on the corrected simulation: every load case now passes its checks",
+   "caption": "B's five baseline shells, pressed with 50 N on the hump, re-run on this week's corrected simulation. The colour shows how much of the printed plastic's strength each part uses: grey is little, red is at its strength. The three closed shells stay mostly grey. B6 (723 N per mm) first reaches its strength at about 88 N, B4 (621) at about 64 N and B0 (476) at about 110 N, each beside a rear skate pad. The user's open shell B1 (28 N per mm) and B5 with seven half-hoops (43) first reach it at about 19 N, so a 50 N press is past it. These are linear estimates, and the plastic's strength across its printed layers is a low-confidence value. Every load case of every shell now passes the simulation's checks; before, the squeeze and the corner presses did not. The other old results (the OP1 example, the ribbed demo and B's first shells) were re-run as well, and all but one ribbed-demo case pass. Opus, not yet reviewed by Fable.",
+   "status": "unreviewed",
+   "by": "A (Opus)",
+   "images": [
+    {
+     "f": "7952ac6c8b2b58844343.jpg",
+     "w": 2600,
+     "h": 1549
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T03:57",
+   "area": "Structure",
+   "title": "Which stockier low ties still let the side board in",
+   "caption": "Of 27 stockier low ties, only those whose top stops 1 mm lower let the side board in on its present way (blue), so the low tie becomes 2.05 mm thick and 2.0 mm high with its underside where it is: by the hand formula it carries 37 N before it buckles instead of 3.8 N, for 0.11 g.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "c5c9135f6aff0de0a9b0.jpg",
+     "w": 2400,
+     "h": 1860
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T03:35",
+   "area": "Structure",
+   "title": "B's stage-3 structure checked on solid elements: 64 N of palm press is the lowest number that holds; lower readings wait for stage 4",
+   "caption": "We loaded B's stage-3 structure on three ever finer meshes: the lowest numbers that hold are about 64 N of palm press (the right side wall just behind the button opening), 46 N of squeeze (the low tie's right end) and 60 N on the rear corner, but they are not where it first reaches its strength, because readings that do not hold sit lower (palm 50-58 N, squeeze 30-40 N, rear corner 36 and 44 N) and wait for stage 4, among them both rails, whose rear ends stop under the arch in a sharp inside corner that is not yet on the fillet list (last picture; linear estimates; Opus, with Fable's four corrections applied; the rail picture is not yet reviewed by Fable).",
+   "status": "unreviewed",
+   "by": "A (Opus)",
+   "images": [
+    {
+     "f": "208a3bb53a805867037b.jpg",
+     "w": 2400,
+     "h": 1500
+    },
+    {
+     "f": "bb325db1876d4ea6cfa1.jpg",
+     "w": 2400,
+     "h": 1350
+    },
+    {
+     "f": "f77c752d152fb87fbc2a.jpg",
+     "w": 2400,
+     "h": 1350
+    },
+    {
+     "f": "1e6b23ffb871baaa14bc.jpg",
+     "w": 2400,
+     "h": 1350
+    },
+    {
+     "f": "64dc1a85a2608ac08edf.jpg",
+     "w": 2400,
+     "h": 1350
+    },
+    {
+     "f": "a205960c00d49f317e84.jpg",
+     "w": 2400,
+     "h": 1600
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T02:57",
+   "area": "Structure",
+   "title": "Sketch: the rails carry on behind the rear edge of the button opening",
+   "caption": "Each rail under the buttons now carries on behind the rear edge of the button opening and climbs in one smooth curve to the rib behind (blue) instead of stepping up through the thin arch; in the test model the two highest stress readings near the rail roots fall from 1.3 and 1.2 to 0.5 and 0.9, for 0.013 g - an indicator that the solid-model check still has to confirm.",
+   "status": "sketch",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "d9d43d9d98f4a2dfc072.jpg",
+     "w": 1733,
+     "h": 2600
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T02:26",
+   "area": "Structure",
+   "title": "Sketch: the corner where the rails meet the rear edge of the button opening",
+   "caption": "Where each rail under the buttons meets the rear edge of the button opening, a rounded corner only fits if the rail's top dips there (blue), and the rail gets its depth back underneath; how the rail runs out behind that edge, where the rib it joins sits higher, is being drawn next.",
+   "status": "sketch",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "88e70a1281933ea5001b.jpg",
+     "w": 2229,
+     "h": 2600
+    }
+   ],
+   "origin": "user-design"
+  },
+  {
+   "time": "2026-12-09T02:15",
+   "area": "Simulation",
+   "title": "Simulation core, round 4: glued parts no longer resist moving as a whole; squeeze and twist balanced; the drop stays rough",
+   "caption": "Three fixes from Fable's third review of the simulation core. Left: parts glued across a small gap no longer resist being moved or turned as a whole, so in the twist and corner-drop tests the support now carries almost nothing (before up to 22 % of the load, now below 0.01 %). The side squeeze now pushes along one line through the mouse and the twist is balanced exactly; on two vault mice the squeeze is refused because the push from the right passes through a gap in the side wall (probably the seam between the shells) and lands on the far wall. Right: in the corner drop, with one fixed zone around the impact left out, the weak point outside that zone is the same spot with a 4 mm and an 8 mm impact patch on three of the four mice, but its failure index still changes with the patch size (by -11 % to +32 %, and up to about 4 times on the R5, whose weak point also moves about 11 mm). So the drop now reports only where it dents first and its force, marked rough, and goes back to Fable. Opus, not yet reviewed by Fable.",
+   "status": "unreviewed",
+   "by": "A (Opus)",
+   "images": [
+    {
+     "f": "7feb3e67bd6d661fa02f.jpg",
+     "w": 1600,
+     "h": 900
+    }
+   ],
+   "origin": "ours"
+  },
+  {
+   "time": "2026-12-09T02:15",
+   "area": "Print",
+   "title": "How the chosen structure prints, and what the mouse weighs with it",
+   "caption": "Checked layer by layer against the print rule: most of the roof skin can bridge from rib to rib, but about 750 mm of undersides - the arches' crowns, the lengthwise ribs, the low tie (49 mm) and the rib in front of the wheel (40 mm) - hang in the air and will need break-away fins, which are laid out once the structure is fixed; on the slicer's weights the whole mouse is 29.2 g of 30.0 g.",
+   "status": "unreviewed",
+   "by": "Opus (account B), not yet reviewed by Fable",
+   "images": [
+    {
+     "f": "d0cbeec5d8a77806bbf7.jpg",
+     "w": 2400,
+     "h": 1200
+    }
+   ],
+   "origin": "user-design"
+  },
   {
    "time": "2026-12-09T01:41",
    "area": "Printing",
@@ -2002,17 +2442,17 @@
    "by": "A",
    "images": [
     {
-     "f": "27b07141afbd24702f12.jpg",
+     "f": "8862daed3ef41af0afa0.jpg",
      "w": 1600,
      "h": 1200
     },
     {
-     "f": "34dbec94daae97f2e3d9.jpg",
+     "f": "0309362492ed0f471914.jpg",
      "w": 1600,
      "h": 1200
     },
     {
-     "f": "7f7a07fc4cb702a67a77.jpg",
+     "f": "54a9eebff72c4383c410.jpg",
      "w": 1600,
      "h": 1200
     }
